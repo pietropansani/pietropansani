@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Pietro%20Pansani&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20em%20forma%C3%A7%C3%A3o%20%7C%20Python%20%7C%20Web&descSize=18&descAlignY=60" width="100%" />
 
 <a href="https://github.com/pietropansani">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Aprender+%E2%86%92+Praticar+%E2%86%92+Criar+%E2%86%92+Evoluir;Estudante+de+Desenvolvimento+de+Sistemas;Apaixonado+por+Python+%F0%9F%90%8D;Transformando+ideias+em+c%C3%B3digo+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Aprender+%E2%86%92+Praticar+%E2%86%92+Criar+%E2%86%92+Evoluir;Estudante+de+Bundologia;Apaixonado+por+da+o+cu+%F0%9F%90%8D;Transformando+ideias+em+c%C3%B3digo+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br><br>
